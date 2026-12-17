@@ -1,0 +1,30 @@
+# A cada push na main que mude o pacote, confere, monta o zip e publica uma Release.
+# O link fixo do último zip é .../releases/latest/download/survival-pack.zip
+name: Publicar pacote
+
+on:
+  push:
+    branches: [main]
+    paths: ["assets/**", "pack.mcmeta", "montar.py", ".github/workflows/publicar.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Um push por vez, para a Release mais nova ser mesmo a última.
+concurrency: publicar
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir e montar
+        run: python3 montar.py
+      - name: Publicar a Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          gh release create "v${{ github.run_number }}" survival-pack.zip
+          --target "${{ github.sha }}" --title "Pacote v${{ github.run_number }}"
+          --notes "SHA-1: $(sha1sum survival-pack.zip | cut -d ' ' -f 1)" --latest

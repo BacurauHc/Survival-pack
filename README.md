@@ -1,0 +1,39 @@
+# survival-pack
+
+O resource pack do servidor. O AgroBase manda cada jogador baixar o zip publicado aqui, direto do GitHub.
+
+## Onde fica cada coisa
+
+| Pasta | O que tem |
+| --- | --- |
+| `assets/survival/items/` | O item na mão: liga o id ao modelo. Um arquivo por item (`queijo_minas.json`) |
+| `assets/survival/items/movel/` | O móvel no chão, um arquivo por estágio (`moinho.json`, `moinho_girando.json`) |
+| `assets/survival/models/item/` e `models/movel/` | Modelos exportados do Blockbench |
+| `assets/survival/textures/item/` e `textures/movel/` | Texturas PNG |
+| `blockbench/` | Os projetos `.bbmodel`. Não vão no zip |
+
+## Acrescentar um item
+
+1. No Blockbench, abra o projeto (Java Block/Item). Na textura, use o namespace `survival` e a pasta `item` (ou `movel`).
+2. File > Export > Export Block/Item Model, em `models/item/<id>.json`. Salve a textura em `textures/item/<id>.png`.
+3. Crie `items/<id>.json`:
+   ```json
+   { "model": { "type": "minecraft:model", "model": "survival:item/<id>" } }
+   ```
+4. Rode `python montar.py`. Ele confere tudo e diz o que falta.
+
+Móvel: desenhe do chão para cima, com a **frente no norte**, e ponha o modelo em `models/movel/`. Crie
+`items/<id>.json` (na mão) e `items/movel/<id>.json` (no chão), os dois apontando para ele.
+
+## Publicar
+
+1. Commit e push na `main`. A Action confere, monta o zip e cria uma Release.
+2. No servidor, `/agrobase pacote recarregar`.
+
+Até o passo 2, o servidor continua mandando a versão anterior, e ninguém é desconectado.
+
+O repositório precisa ser **público**: o jogo dos jogadores baixa o zip sem login.
+
+## Provisórios
+
+Feitos só para testar o pacote no jogo, até a arte final: `moinho`, `suco_laranja` e `farinha_trigo`.
