@@ -34,6 +34,9 @@ Até o passo 2, o servidor continua mandando a versão anterior, e ninguém é d
 
 O repositório precisa ser **público**: o jogo dos jogadores baixa o zip sem login.
 
-## Provisórios
+## Modelos
 
-Feitos só para testar o pacote no jogo, até a arte final: `moinho`, `suco_laranja` e `farinha_trigo`.
+Todos têm o projeto em `blockbench/`. Ainda não foram vistos num cliente de verdade.
+
+- `moinho_girando` é o `moinho` com as velas giradas 45° (grupo `velas`, eixo z, origem no cubo). Mexeu num, refaça o outro.
+- No `suco_laranja`, o vidro é semitransparente e fica por último na lista de elementos: o jogo desenha primeiro o suco e depois o vidro por cima. Ao acrescentar peças, mantenha o grupo `copo` no fim.
