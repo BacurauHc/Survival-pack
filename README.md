@@ -40,3 +40,4 @@ Todos têm o projeto em `blockbench/`. Ainda não foram vistos num cliente de ve
 
 - `moinho_girando` é o `moinho` com as velas giradas 45° (grupo `velas`, eixo z, origem no cubo). Mexeu num, refaça o outro.
 - No `suco_laranja`, o vidro é semitransparente e fica por último na lista de elementos: o jogo desenha primeiro o suco e depois o vidro por cima. Ao acrescentar peças, mantenha o grupo `copo` no fim.
+- Árvores do Pomar e Apiário (`<arvore>_muda`, `_jovem`, `_florida`, `_frutos`): jovem, florida e com frutos são desenhadas em escala 1:2 (8 unidades = 1 bloco) e usam `scale 2` e `translation [0, 8, 0]` na visão fixed, para passar dos 2 blocos do limite. A muda é em escala cheia, sem fixed. As quatro de cada espécie dividem a mesma textura (`textures/movel/<arvore>.png`, 32 × 32), e a florida e a com frutos têm as mesmas posições de flor e fruto, para a troca de modelo ficar suave. Foram geradas por código no Blockbench; mexeu na florida, confira a com frutos.
