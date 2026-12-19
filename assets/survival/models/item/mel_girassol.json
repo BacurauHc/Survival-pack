@@ -1,6 +1,122 @@
 {
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "survival:item/mel_girassol"
-  }
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "survival:item/mel_girassol"
+	},
+	"elements": [
+		{
+			"name": "mel",
+			"from": [4.8, 3.3, 4.8],
+			"to": [11.2, 10.2, 11.2],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 6.75, 8]},
+			"faces": {
+				"north": {"uv": [4, 0, 7, 3.5], "texture": "#0"},
+				"east": {"uv": [4, 0, 7, 3.5], "texture": "#0"},
+				"south": {"uv": [4, 0, 7, 3.5], "texture": "#0"},
+				"west": {"uv": [4, 0, 7, 3.5], "texture": "#0"},
+				"up": {"uv": [7, 0, 10, 3], "texture": "#0"},
+				"down": {"uv": [7, 0, 10, 3], "texture": "#0"}
+			}
+		},
+		{
+			"name": "rotulo",
+			"from": [4.45, 5, 4.45],
+			"to": [11.55, 9, 11.55],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 7, 8]},
+			"faces": {
+				"north": {"uv": [0, 8, 7, 12], "texture": "#0"},
+				"east": {"uv": [0, 8, 7, 12], "texture": "#0"},
+				"south": {"uv": [0, 8, 7, 12], "texture": "#0"},
+				"west": {"uv": [0, 8, 7, 12], "texture": "#0"},
+				"up": {"uv": [7, 8, 8, 9], "texture": "#0"},
+				"down": {"uv": [7, 8, 8, 9], "texture": "#0"}
+			}
+		},
+		{
+			"name": "pano",
+			"from": [4.6, 11.6, 4.6],
+			"to": [11.4, 12.6, 11.4],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 12.1, 8]},
+			"faces": {
+				"north": {"uv": [8, 5.5, 11.5, 6], "texture": "#0"},
+				"east": {"uv": [8, 5.5, 11.5, 6], "texture": "#0"},
+				"south": {"uv": [8, 5.5, 11.5, 6], "texture": "#0"},
+				"west": {"uv": [8, 5.5, 11.5, 6], "texture": "#0"},
+				"up": {"uv": [8, 4, 11.5, 7.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "saia",
+			"from": [4.2, 10.4, 4.2],
+			"to": [11.8, 12.2, 11.8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 11.3, 8]},
+			"faces": {
+				"north": {"uv": [12, 4, 16, 5], "texture": "#0"},
+				"east": {"uv": [12, 4, 16, 5], "texture": "#0"},
+				"south": {"uv": [12, 4, 16, 5], "texture": "#0"},
+				"west": {"uv": [12, 4, 16, 5], "texture": "#0"},
+				"up": {"uv": [8, 4, 12, 8], "texture": "#0"},
+				"down": {"uv": [12, 5, 16, 8], "texture": "#0"}
+			}
+		},
+		{
+			"name": "barbante",
+			"from": [4.1, 11, 4.1],
+			"to": [11.9, 11.4, 11.9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 11.2, 8]},
+			"faces": {
+				"north": {"uv": [12, 0, 16, 0.5], "texture": "#0"},
+				"east": {"uv": [12, 0, 16, 0.5], "texture": "#0"},
+				"south": {"uv": [12, 0, 16, 0.5], "texture": "#0"},
+				"west": {"uv": [12, 0, 16, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "vidro",
+			"from": [4.5, 3, 4.5],
+			"to": [11.5, 11, 11.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 7, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 3.5, 4], "texture": "#0"},
+				"east": {"uv": [0, 0, 3.5, 4], "texture": "#0"},
+				"south": {"uv": [0, 0, 3.5, 4], "texture": "#0"},
+				"west": {"uv": [0, 0, 3.5, 4], "texture": "#0"},
+				"down": {"uv": [0, 0, 3.5, 3.5], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 1.5, 0.5],
+			"scale": [0.55, 0.55, 0.55]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 1.5, 0.5],
+			"scale": [0.55, 0.55, 0.55]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 45, 0],
+			"translation": [1, 1.5, 0],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -135, 0],
+			"translation": [1, 1.5, 0],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"ground": {
+			"translation": [0, 1, 0],
+			"scale": [0.6, 0.6, 0.6]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"scale": [0.95, 0.95, 0.95]
+		},
+		"head": {
+			"translation": [0, 6, 0]
+		}
+	}
 }
