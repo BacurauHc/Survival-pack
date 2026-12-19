@@ -41,3 +41,10 @@ Todos têm o projeto em `blockbench/`. Ainda não foram vistos num cliente de ve
 - `moinho_girando` é o `moinho` com as velas giradas 45° (grupo `velas`, eixo z, origem no cubo). Mexeu num, refaça o outro.
 - No `suco_laranja`, o vidro é semitransparente e fica por último na lista de elementos: o jogo desenha primeiro o suco e depois o vidro por cima. Ao acrescentar peças, mantenha o grupo `copo` no fim.
 - Árvores do Pomar e Apiário (`<arvore>_muda`, `_jovem`, `_florida`, `_frutos`): jovem, florida e com frutos são desenhadas em escala 1:2 (8 unidades = 1 bloco) e usam `scale 2` e `translation [0, 8, 0]` na visão fixed, para passar dos 2 blocos do limite. A muda é em escala cheia, sem fixed. As quatro de cada espécie dividem a mesma textura (`textures/movel/<arvore>.png`, 32 × 32), e a florida e a com frutos têm as mesmas posições de flor e fruto, para a troca de modelo ficar suave. Foram geradas por código no Blockbench; mexeu na florida, confira a com frutos.
+- Produtos e estações da Agroindústria: gerados por código no Blockbench, com os scripts em `blockbench/codigo/`.
+  - Os scripts: `ag.js` monta, pinta e salva; `itens1.js`, `itens2.js` e `estacoes.js` descrevem cada modelo; `recolor.js` faz a `limonada` e o `suco_manga` a partir do `suco_laranja`, mudando só a cor.
+  - Para refazer um modelo, rode no console do Blockbench, com `window.require = require` antes: carregue `ag.js` e o arquivo do modelo, depois chame `AG.build(ESTACOES.prensa)` e `AG.save('prensa', 'movel', 'prensa')`.
+  - Produtos: textura 32 × 32, 1 pixel por unidade, apoiados no chão do bloco.
+  - Estações: textura 32 × 32 e 1 pixel a cada 2 unidades, como o `moinho`. Os detalhes (boca do forno, porta, fornalha, tampo do barril) ficam a 1 pixel por unidade.
+  - `forno_lenha_aceso` e `defumadouro_aceso` usam a mesma textura do modelo apagado e só acrescentam as peças de brasa, que brilham (`light_emission`).
+  - Frente no norte: a boca do forno, a porta e a fornalha do defumadouro, a bica da prensa e a torneira do barril.
