@@ -38,7 +38,7 @@ window.AG = (function () {
 
   const D = {
     item: { thirdperson_righthand: [[75, 45, 0], [0, 2.5, 0], 0.5], thirdperson_lefthand: [[75, 45, 0], [0, 2.5, 0], 0.5], firstperson_righthand: [[0, 45, 0], [0, 2, 0], 0.55], firstperson_lefthand: [[0, -135, 0], [0, 2, 0], 0.55], ground: [[0, 0, 0], [0, 3, 0], 0.5], gui: [[30, -135, 0], [0, 1, 0], 1] },
-    flat: { thirdperson_righthand: [[75, 45, 0], [0, 3.5, 0], 0.5], thirdperson_lefthand: [[75, 45, 0], [0, 3.5, 0], 0.5], firstperson_righthand: [[0, 45, 0], [0, 3, 0], 0.55], firstperson_lefthand: [[0, -135, 0], [0, 3, 0], 0.55], ground: [[0, 0, 0], [0, 3, 0], 0.5], gui: [[30, -135, 0], [0, 3, 0], 1.1] },
+    flat: { thirdperson_righthand: [[75, 45, 0], [0, 3.5, 0], 0.5], thirdperson_lefthand: [[75, 45, 0], [0, 3.5, 0], 0.5], firstperson_righthand: [[0, 45, 0], [0, 3, 0], 0.55], firstperson_lefthand: [[0, -135, 0], [0, 3, 0], 0.55], ground: [[0, 0, 0], [0, 3, 0], 0.5], gui: [[30, -135, 0], [0, 3, 0], 0.8] },
     st1: { thirdperson_righthand: [[75, 45, 0], [0, 2.5, 0], 0.375], thirdperson_lefthand: [[75, 45, 0], [0, 2.5, 0], 0.375], firstperson_righthand: [[0, 45, 0], [0, 0, 0], 0.4], firstperson_lefthand: [[0, -135, 0], [0, 0, 0], 0.4], ground: [[0, 0, 0], [0, 3, 0], 0.25], gui: [[30, -135, 0], [0, 0, 0], 0.625] },
     st2: { thirdperson_righthand: [[75, 45, 0], [0, 2.5, 0], 0.3], thirdperson_lefthand: [[75, 45, 0], [0, 2.5, 0], 0.3], firstperson_righthand: [[0, 45, 0], [0, 0, 0], 0.3], firstperson_lefthand: [[0, -135, 0], [0, 0, 0], 0.3], ground: [[0, 0, 0], [0, 3, 0], 0.25], gui: [[30, -135, 0], [0, -3, 0], 0.42] }
   };
