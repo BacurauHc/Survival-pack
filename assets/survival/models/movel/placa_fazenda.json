@@ -1,0 +1,180 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "survival:movel/placa_fazenda",
+		"particle": "survival:movel/placa_fazenda"
+	},
+	"elements": [
+		{
+			"name": "mourao_o",
+			"from": [1.5, 0, 7],
+			"to": [3.5, 29, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [2.5, 6, 3, 13.25], "texture": "#0"},
+				"east": {"uv": [0.5, 6.5, 1, 13.75], "texture": "#0"},
+				"south": {"uv": [3, 6.5, 3.5, 13.75], "texture": "#0"},
+				"west": {"uv": [2, 6.5, 2.5, 13.75], "texture": "#0"},
+				"up": {"uv": [5, 7, 5.5, 7.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "mourao_l",
+			"from": [12.5, 0, 7],
+			"to": [14.5, 29, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [1, 6.5, 1.5, 13.75], "texture": "#0"},
+				"east": {"uv": [1.5, 6, 2, 13.25], "texture": "#0"},
+				"south": {"uv": [1, 6.5, 1.5, 13.75], "texture": "#0"},
+				"west": {"uv": [0, 6, 0.5, 13.25], "texture": "#0"},
+				"up": {"uv": [5.5, 7.5, 6, 8], "texture": "#0"}
+			}
+		},
+		{
+			"name": "ponta_o",
+			"from": [1.75, 29, 7.25],
+			"to": [3.25, 30, 8.75],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [4, 7, 4.375, 7.25], "texture": "#0"},
+				"east": {"uv": [4, 7, 4.375, 7.25], "texture": "#0"},
+				"south": {"uv": [5.5, 6, 5.875, 6.25], "texture": "#0"},
+				"west": {"uv": [4, 7, 4.375, 7.25], "texture": "#0"},
+				"up": {"uv": [5.5, 7, 5.875, 7.375], "texture": "#0"}
+			}
+		},
+		{
+			"name": "ponta_l",
+			"from": [12.75, 29, 7.25],
+			"to": [14.25, 30, 8.75],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [4, 6, 4.375, 6.25], "texture": "#0"},
+				"east": {"uv": [5, 7.5, 5.375, 7.75], "texture": "#0"},
+				"south": {"uv": [5.5, 6, 5.875, 6.25], "texture": "#0"},
+				"west": {"uv": [4.5, 7.5, 4.875, 7.75], "texture": "#0"},
+				"up": {"uv": [4, 7, 4.375, 7.375], "texture": "#0"}
+			}
+		},
+		{
+			"name": "travessa",
+			"from": [3.5, 9, 7.5],
+			"to": [12.5, 10.5, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [13.5, 1.5, 15.75, 1.875], "texture": "#0"},
+				"south": {"uv": [12, 1.5, 14.25, 1.875], "texture": "#0"},
+				"up": {"uv": [10, 0, 12.25, 0.25], "texture": "#0"},
+				"down": {"uv": [9, 2.5, 11.25, 2.75], "texture": "#0"}
+			}
+		},
+		{
+			"name": "pedra_o",
+			"from": [1, 0, 6.5],
+			"to": [4, 1.5, 9.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [10, 4, 10.75, 4.375], "texture": "#0"},
+				"east": {"uv": [10.5, 5.5, 11.25, 5.875], "texture": "#0"},
+				"south": {"uv": [9.5, 5.5, 10.25, 5.875], "texture": "#0"},
+				"west": {"uv": [10.5, 4.5, 11.25, 4.875], "texture": "#0"},
+				"up": {"uv": [9, 4, 9.75, 4.75], "texture": "#0"}
+			}
+		},
+		{
+			"name": "pedra_l",
+			"from": [12, 0, 6.5],
+			"to": [15, 1.5, 9.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [10, 5, 10.75, 5.375], "texture": "#0"},
+				"east": {"uv": [8, 4.5, 8.75, 4.875], "texture": "#0"},
+				"south": {"uv": [10, 4, 10.75, 4.375], "texture": "#0"},
+				"west": {"uv": [8.5, 4, 9.25, 4.375], "texture": "#0"},
+				"up": {"uv": [10, 4, 10.75, 4.75], "texture": "#0"}
+			}
+		},
+		{
+			"name": "tabua",
+			"from": [0, 15, 5.75],
+			"to": [16, 27, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 8, 6], "texture": "#0"},
+				"east": {"uv": [13.5, 1, 13.8125, 4], "texture": "#0"},
+				"south": {"uv": [11, 0, 15, 3], "texture": "#0"},
+				"west": {"uv": [10.5, 1, 10.8125, 4], "texture": "#0"},
+				"up": {"uv": [12, 2.5, 16, 2.8125], "texture": "#0"},
+				"down": {"uv": [10.5, 3.5, 14.5, 3.8125], "texture": "#0"}
+			}
+		},
+		{
+			"name": "beiral",
+			"from": [-0.5, 27, 5.5],
+			"to": [16.5, 28, 7.25],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 8, 8]},
+			"faces": {
+				"north": {"uv": [8.5, 3, 12.75, 3.25], "texture": "#0"},
+				"east": {"uv": [10.5, 2, 10.9375, 2.25], "texture": "#0"},
+				"south": {"uv": [11.5, 3, 15.75, 3.25], "texture": "#0"},
+				"west": {"uv": [9, 2.5, 9.4375, 2.75], "texture": "#0"},
+				"up": {"uv": [8, 0.5, 12.25, 0.9375], "texture": "#0"},
+				"down": {"uv": [10.5, 3.5, 14.75, 3.9375], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.3, 0.3, 0.3]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.3, 0.3, 0.3]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 45, 0],
+			"scale": [0.3, 0.3, 0.3]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, -135, 0],
+			"scale": [0.3, 0.3, 0.3]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"translation": [0, -3, 0],
+			"scale": [0.42, 0.42, 0.42]
+		}
+	},
+	"groups": [
+		{
+			"name": "mouroes",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3, 4]
+		},
+		{
+			"name": "base",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [5, 6]
+		},
+		{
+			"name": "placa",
+			"origin": [8, 8, 8],
+			"scope": 0,
+			"color": 0,
+			"children": [7, 8]
+		}
+	]
+}
