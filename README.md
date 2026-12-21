@@ -51,4 +51,8 @@ Todos têm o projeto em `blockbench/`. Ainda não foram vistos num cliente de ve
   - Estações: textura 32 × 32 e 1 pixel a cada 2 unidades, como o `moinho`. Os detalhes (boca do forno, porta, fornalha, tampo do barril) ficam a 1 pixel por unidade.
   - `forno_lenha_aceso` e `defumadouro_aceso` usam a mesma textura do modelo apagado e só acrescentam as peças de brasa, que brilham (`light_emission`).
   - Frente no norte: a boca do forno, a porta e a fornalha do defumadouro, a bica da prensa e a torneira do barril.
+- Máquinas Agrícolas (`aspersor`, `plantadeira`, `colheitadeira`): textura 32 × 32, 1 pixel por unidade, frente no norte. A ligada (`aspersor_ligado`, `plantadeira_ligada`, `colheitadeira_ligada`) usa a textura da parada.
+  - `aspersor_ligado` acrescenta quatro jatos translúcidos (grupo `jatos`), que passam até um bloco para fora da base. `plantadeira_ligada` e `colheitadeira_ligada` são a parada com as luzes acesas (`light_emission`).
+  - A água do aspersor e o vidro da cabine são semitransparentes e ficam por último na lista de elementos, como no `suco_laranja`.
+  - Gerados por `blockbench/codigo/maquinas.js` com o `ag.js`: `window.salvarMaquinas()` monta e grava os seis, com os itens.
 - `placa_fazenda` (Fazenda Registrada): tábua larga sobre dois mourões, 2 blocos de altura, frente no norte, com um feixe de trigo pintado na frente. O topo fica a 30 unidades, abaixo do texto que o AgroBase põe a 2,25 blocos. Textura 32 × 32, 1 pixel a cada 2 unidades; a frente da tábua tem 1 pixel por unidade. Gerado por `blockbench/codigo/placa.js` com o `ag.js`: `AG.build(PLACA)` e `AG.save('placa_fazenda', 'movel', 'placa_fazenda')`.
