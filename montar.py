@@ -3,6 +3,9 @@
 Um arquivo faltando ou com nome errado não dá erro no jogo: só aparece o cubo roxo e preto. Por isso a conferência
 vem antes, e com qualquer problema o zip não sai. O mesmo conteúdo gera sempre o mesmo zip, byte a byte, para os
 jogadores não baixarem de novo à toa.
+
+O pacote sai de duas pastas: assets/, dos plugins de fazenda, e cosmeticos/pack/assets/, do Cosméticos. Cada uma só pode
+ter os namespaces dela, e as duas nunca podem ter o mesmo arquivo.
 """
 import json
 import re
@@ -12,10 +15,12 @@ import zipfile
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
-ASSETS = RAIZ / "assets"
+# De minecraft: só entram os atlas, que o jogo soma aos dele. Qualquer outro arquivo tomaria o lugar de um do jogo.
+ORIGENS = {RAIZ / "assets": ("survival/", "minecraft/atlases/"), RAIZ / "cosmeticos" / "pack" / "assets": ("submundo/",)}
 ZIP = RAIZ / "survival-pack.zip"
 NOME = re.compile(r"[a-z0-9_./-]+")
 problemas = []
+pacote = {}  # caminho dentro de assets/ -> arquivo
 
 
 def problema(arquivo, texto):
@@ -41,11 +46,38 @@ def achar(quem, ref, pasta, extensao):
     espaco, _, caminho = ref.rpartition(":")
     if (espaco or "minecraft") == "minecraft":
         return None
-    arquivo = ASSETS / espaco / pasta / (caminho + extensao)
-    if not arquivo.is_file():
-        problema(quem, f"{ref} não existe (falta {arquivo.relative_to(RAIZ).as_posix()})")
+    destino = f"{espaco}/{pasta}/{caminho}{extensao}"
+    if destino not in pacote:
+        problema(quem, f"{ref} não existe (falta {destino})")
         return None
-    return arquivo
+    return pacote[destino]
+
+
+def juntar():
+    """Preenche o pacote com as duas origens. Dois nomes que só mudam na maiúscula também contam como repetidos."""
+    vistos = {}
+    for origem, permitidos in ORIGENS.items():
+        for arquivo in sorted(a for a in origem.rglob("*") if a.is_file()):
+            caminho = arquivo.relative_to(origem).as_posix()
+            if not caminho.startswith(permitidos):
+                problema(arquivo, f"em {origem.relative_to(RAIZ).as_posix()} só entra {' e '.join(permitidos)}")
+            outro = vistos.setdefault(caminho.lower(), arquivo)
+            if outro != arquivo:
+                problema(arquivo, f"repetido: {outro.relative_to(RAIZ).as_posix()} já ocupa este lugar no pacote")
+            pacote[caminho] = arquivo
+
+
+def pastas_dos_atlas():
+    """As pastas de textures/ que o jogo carrega para modelos: as dele e as dos atlas do pacote."""
+    pastas = ["item/", "block/"]
+    for atlas in ("items", "blocks"):
+        arquivo = pacote.get(f"minecraft/atlases/{atlas}.json")
+        for fonte in ler(arquivo).get("sources", []) if arquivo else []:
+            if fonte.get("type") in ("directory", "minecraft:directory") and fonte.get("prefix") == f"{fonte.get('source')}/":
+                pastas.append(fonte["prefix"])
+            else:
+                problema(arquivo, f"esperado só fontes directory com prefix igual a source/, e veio {fonte}")
+    return tuple(pastas)
 
 
 def modelos_do_item(no):
@@ -69,7 +101,7 @@ def conferir_item(arquivo):
         achar(arquivo, ref, "models", ".json")
 
 
-def conferir_modelo(arquivo):
+def conferir_modelo(arquivo, pastas):
     modelo = ler(arquivo)
     texturas = modelo.get("textures", {})
     for ref in texturas.values():
@@ -78,7 +110,8 @@ def conferir_modelo(arquivo):
         if not str(ref).startswith("#"):
             if isinstance(ref, str) and ":" not in ref:
                 problema(arquivo, f"textura {ref} sem survival: na frente (no Blockbench, ajuste o namespace e a pasta)")
-            achar(arquivo, ref, "textures", ".png")
+            if achar(arquivo, ref, "textures", ".png") and not ref.partition(":")[2].startswith(pastas):
+                problema(arquivo, f"textura {ref}: o jogo só carrega {', '.join(pastas)} (veja assets/minecraft/atlases)")
     if "parent" in modelo:
         achar(arquivo, modelo["parent"], "models", ".json")
     for numero, elemento in enumerate(modelo.get("elements", []), 1):
@@ -104,20 +137,20 @@ def conferir_textura(arquivo):
 
 
 def main():
-    pacote = ler(RAIZ / "pack.mcmeta").get("pack", {}) if (RAIZ / "pack.mcmeta").is_file() else {}
-    if not {"description", "min_format", "max_format"} <= pacote.keys():
+    meta = ler(RAIZ / "pack.mcmeta").get("pack", {}) if (RAIZ / "pack.mcmeta").is_file() else {}
+    if not {"description", "min_format", "max_format"} <= meta.keys():
         problemas.append("pack.mcmeta: falta description, min_format ou max_format")
 
-    arquivos = sorted(a for a in ASSETS.rglob("*") if a.is_file())
-    for arquivo in arquivos:
-        caminho = arquivo.relative_to(ASSETS).as_posix()
+    juntar()
+    pastas = pastas_dos_atlas()
+    for caminho, arquivo in sorted(pacote.items()):
         pasta = caminho.split("/")[1]
         if not NOME.fullmatch(caminho):
             problema(arquivo, "nome só pode ter a-z, 0-9, _ e - (sem maiúscula, acento ou espaço)")
         elif pasta == "items" and arquivo.suffix == ".json":
             conferir_item(arquivo)
         elif pasta == "models" and arquivo.suffix == ".json":
-            conferir_modelo(arquivo)
+            conferir_modelo(arquivo, pastas)
         elif pasta == "textures" and arquivo.suffix == ".png":
             conferir_textura(arquivo)
         elif arquivo.suffix not in (".json", ".mcmeta", ".ogg"):
@@ -129,16 +162,17 @@ def main():
         sys.exit(1)
 
     with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as saida:
-        for arquivo in [RAIZ / "pack.mcmeta", *arquivos]:
+        for nome, arquivo in [("pack.mcmeta", RAIZ / "pack.mcmeta"),
+                              *((f"assets/{caminho}", arquivo) for caminho, arquivo in sorted(pacote.items()))]:
             dados = arquivo.read_bytes()
             if arquivo.suffix in (".json", ".mcmeta"):
                 dados = dados.replace(b"\r\n", b"\n")  # o git do Windows troca o fim de linha
-            info = zipfile.ZipInfo(arquivo.relative_to(RAIZ).as_posix(), (1980, 1, 1, 0, 0, 0))
+            info = zipfile.ZipInfo(nome, (1980, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.create_system = 3
             info.external_attr = 0o644 << 16
             saida.writestr(info, dados)
-    print(f"{ZIP.name}: {len(arquivos)} arquivos, {ZIP.stat().st_size} bytes")
+    print(f"{ZIP.name}: {len(pacote)} arquivos, {ZIP.stat().st_size} bytes")
 
 
 main()

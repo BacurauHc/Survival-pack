@@ -1,0 +1,7 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "submundo:item/eclipse_lanca"
+  },
+  "swap_animation_scale": 1.95
+}
