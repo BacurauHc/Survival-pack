@@ -23,6 +23,12 @@ em `assets/minecraft/atlases/items.json`, ou o modelo aparece roxo e preto.
 As skins e caixas vêm da arte do Codex e são geradas pelo repositório `cosmeticos`, com `python arte/exportar.py`. Para
 ler o zip com o código do próprio jogo, rode lá `bash robo/conferir-pacote.sh`.
 
+## Versões do jogo
+
+O `pack.mcmeta` aceita os formatos de 97.1 (Minecraft 26.3, a versão do servidor) a 104.0 (26.4.1). Em 23/12/2026, o zip foi lido com o código dos dois clientes: itens, modelos, texturas, skins e caixas valem nos dois. Quem joga numa versão mais nova que a do servidor entra pelo ViaVersion e recebe este mesmo pacote; sem a faixa, o jogo dele o recusaria por velho.
+
+Saiu versão nova do Minecraft? Confira com `robo/conferir-pacote.sh` do repositório `cosmeticos`, com o jar do cliente novo em `CLIENTE`, e só então aumente o `max_format`.
+
 ## Acrescentar um item
 
 1. No Blockbench, abra o projeto (Java Block/Item). Na textura, use o namespace `survival` e a pasta `item` (ou `movel`).
