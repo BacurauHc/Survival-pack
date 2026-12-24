@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/seriema_seriema","particle":"bettermodel:item/seriema_seriema"},"elements":[{"from":[6.7,6.5723495,6.755519],"to":[9.3,9.97235,6.755519],"faces":{"north":{"uv":[8.1875,0.0,8.5,0.4375],"tintindex":0,"texture":"#0"},"south":{"uv":[8.5,0.0,8.8125,0.4375],"tintindex":0,"texture":"#0"}}}],"display":{"fixed":{"rotation":[-22.000002,0.0,0.0]}}}

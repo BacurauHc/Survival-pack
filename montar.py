@@ -4,8 +4,8 @@ Um arquivo faltando ou com nome errado não dá erro no jogo: só aparece o cubo
 vem antes, e com qualquer problema o zip não sai. O mesmo conteúdo gera sempre o mesmo zip, byte a byte, para os
 jogadores não baixarem de novo à toa.
 
-O pacote sai de duas pastas: assets/, dos plugins de fazenda, e cosmeticos/pack/assets/, do Cosméticos. Cada uma só pode
-ter os namespaces dela, e as duas nunca podem ter o mesmo arquivo.
+O pacote sai de três pastas: assets/, dos plugins de fazenda; cosmeticos/pack/assets/, do Cosméticos; e fauna/pack/assets/,
+dos animais (gerada pelo BetterModel). Cada uma só pode ter os namespaces dela, e nunca pode haver o mesmo arquivo em duas.
 """
 import json
 import re
@@ -16,7 +16,8 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
 # De minecraft: só entram os atlas, que o jogo soma aos dele. Qualquer outro arquivo tomaria o lugar de um do jogo.
-ORIGENS = {RAIZ / "assets": ("survival/", "minecraft/atlases/"), RAIZ / "cosmeticos" / "pack" / "assets": ("submundo/",)}
+ORIGENS = {RAIZ / "assets": ("survival/", "minecraft/atlases/"), RAIZ / "cosmeticos" / "pack" / "assets": ("submundo/",),
+           RAIZ / "fauna" / "pack" / "assets": ("bettermodel/",)}
 ZIP = RAIZ / "survival-pack.zip"
 NOME = re.compile(r"[a-z0-9_./-]+")
 problemas = []

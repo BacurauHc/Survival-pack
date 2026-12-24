@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/ema_ema","particle":"bettermodel:item/ema_ema"},"elements":[{"from":[4.4,-0.117949486,15.668396],"to":[11.6,5.8820505,15.668396],"faces":{"north":{"uv":[4.3125,0.0,5.1875,0.75],"tintindex":0,"texture":"#0"},"south":{"uv":[5.1875,0.0,6.0625,0.75],"tintindex":0,"texture":"#0"}}}],"display":{"fixed":{"rotation":[-30.0,0.0,0.0]}}}

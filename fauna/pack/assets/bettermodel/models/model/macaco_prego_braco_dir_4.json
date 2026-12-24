@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/macaco_prego_macaco_prego","particle":"bettermodel:item/macaco_prego_macaco_prego"},"elements":[{"from":[8.3,3.8000002,10.2],"to":[8.3,7.4000006,12.2],"faces":{"east":{"uv":[15.25,0.4375,15.5,0.875],"tintindex":0,"texture":"#0"},"west":{"uv":[15.5,0.4375,15.75,0.875],"tintindex":0,"texture":"#0"}}}]}

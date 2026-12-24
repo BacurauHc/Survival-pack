@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/tamandua_mirim_tamandua_mirim","particle":"bettermodel:item/tamandua_mirim_tamandua_mirim"},"elements":[{"from":[8.45,4.0000005,10.200001],"to":[8.45,7.4000006,12.4],"faces":{"east":{"uv":[14.4375,0.5625,14.6875,1.0],"tintindex":0,"texture":"#0"},"west":{"uv":[6.125,0.625,6.375,1.0625],"tintindex":0,"texture":"#0"}}}]}

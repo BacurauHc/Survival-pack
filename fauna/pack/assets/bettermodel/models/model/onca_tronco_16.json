@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/onca_onca","particle":"bettermodel:item/onca_onca"},"elements":[{"from":[6.23,17.137712,5.030711],"to":[9.77,18.737713,8.644112],"faces":{"south":{"uv":[5.75,4.0625,6.1875,4.25],"tintindex":0,"texture":"#0"},"up":{"uv":[1.25,1.9375,1.6875,2.375],"tintindex":0,"texture":"#0"}}}],"display":{"fixed":{"rotation":[96.70981,0.0,-0.0]}}}

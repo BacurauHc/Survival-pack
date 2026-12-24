@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/quati_quati","particle":"bettermodel:item/quati_quati"},"elements":[{"from":[6.73,14.996578,7.9874163],"to":[9.27,16.29658,11.0894165],"faces":{"south":{"uv":[11.6875,1.75,12.0,1.9375],"tintindex":0,"texture":"#0"},"up":{"uv":[2.25,0.6875,2.5625,1.0625],"tintindex":0,"texture":"#0"}}}],"display":{"fixed":{"rotation":[74.0546,0.0,-0.0]}}}

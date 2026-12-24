@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/borboleta_azul_borboleta_azul","particle":"bettermodel:item/borboleta_azul_borboleta_azul"},"elements":[{"from":[7.95,8.030001,6.6],"to":[17.55,8.030001,16.6],"faces":{"up":{"uv":[8.375,0.0,10.75,2.5],"tintindex":0,"texture":"#0"},"down":{"uv":[6.0,0.0,8.375,2.5],"tintindex":0,"texture":"#0"}}}]}

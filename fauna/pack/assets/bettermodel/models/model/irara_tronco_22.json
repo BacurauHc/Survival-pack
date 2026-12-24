@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/irara_irara","particle":"bettermodel:item/irara_irara"},"elements":[{"from":[5.8026752,3.1715312,2.6],"to":[5.8026752,5.671531,12.4],"faces":{"east":{"uv":[11.0,1.0,9.75,1.3125],"tintindex":0,"texture":"#0"},"west":{"uv":[9.75,1.0,8.5,1.3125],"tintindex":0,"texture":"#0"}}}],"display":{"fixed":{"rotation":[0.0,0.0,-7.9999995]}}}

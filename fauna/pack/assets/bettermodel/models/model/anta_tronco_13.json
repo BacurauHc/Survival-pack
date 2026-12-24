@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/anta_anta","particle":"bettermodel:item/anta_anta"},"elements":[{"from":[6.23,17.533749,9.191804],"to":[9.77,19.633749,13.189704],"faces":{"south":{"uv":[4.0,3.875,4.4375,4.125],"tintindex":0,"texture":"#0"},"up":{"uv":[6.75,2.0,7.1875,2.5],"tintindex":0,"texture":"#0"}}}],"display":{"fixed":{"rotation":[66.80141,0.0,-0.0]}}}

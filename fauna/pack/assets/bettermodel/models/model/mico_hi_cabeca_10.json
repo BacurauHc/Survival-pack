@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/mico_mico","particle":"bettermodel:item/mico_mico"},"elements":[{"from":[2.1999998,2.07085,7.2238107],"to":[13.8,14.07085,7.2238107],"faces":{"north":{"uv":[0.0,0.0,1.4375,1.5],"tintindex":0,"texture":"#0"},"south":{"uv":[1.4375,0.0,2.875,1.5],"tintindex":0,"texture":"#0"}}}],"display":{"fixed":{"rotation":[9.999999,0.0,-0.0]}}}

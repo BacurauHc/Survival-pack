@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/capivara_capivara","particle":"bettermodel:item/capivara_capivara"},"elements":[{"from":[11.728,3.8195133,3.75],"to":[11.728,5.8195133,7.25],"faces":{"east":{"uv":[10.8125,3.5,11.25,3.75],"tintindex":0,"texture":"#0"},"west":{"uv":[11.25,3.5,11.6875,3.75],"tintindex":0,"texture":"#0"}}}],"display":{"fixed":{"rotation":[0.0,0.0,9.999999]}}}

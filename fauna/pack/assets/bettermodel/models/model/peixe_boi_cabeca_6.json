@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/peixe_boi_peixe_boi","particle":"bettermodel:item/peixe_boi_peixe_boi"},"elements":[{"from":[9.981318,7.9679418,3.8297348],"to":[11.859718,9.846441,6.6174345],"faces":{"east":{"uv":[5.125,2.75,5.5,3.0],"tintindex":0,"texture":"#0"}}}],"display":{"fixed":{"rotation":[-32.47123,-7.48854E-6,45.499985]}}}

@@ -12,16 +12,22 @@ O resource pack do servidor. O AgroBase manda cada jogador baixar o zip publicad
 | `assets/survival/textures/item/` e `textures/movel/` | Texturas PNG |
 | `assets/minecraft/atlases/` | Diz ao jogo para carregar também as texturas de `textures/movel/` |
 | `cosmeticos/pack/assets/submundo/` | As skins e as caixas do Cosméticos. Gerado: não edite à mão |
+| `fauna/pack/assets/bettermodel/` | Os 49 animais. Gerado pelo BetterModel: não edite à mão |
 | `blockbench/` | Os projetos `.bbmodel`. Não vão no zip |
 
-O zip junta `assets/` e `cosmeticos/pack/assets/`. O `montar.py` recusa arquivo repetido entre as duas, pasta de outro
-dono, referência que não existe e textura que o jogo não carregaria.
+O zip junta `assets/`, `cosmeticos/pack/assets/` e `fauna/pack/assets/`. O `montar.py` recusa arquivo repetido entre
+elas, pasta de outro dono, referência que não existe e textura que o jogo não carregaria.
 
 O jogo só carrega sozinho as texturas de `textures/item/` e `textures/block/`. Numa pasta nova, acrescente a fonte dela
 em `assets/minecraft/atlases/items.json`, ou o modelo aparece roxo e preto.
 
 As skins e caixas vêm da arte do Codex e são geradas pelo repositório `cosmeticos`, com `python arte/exportar.py`. Para
 ler o zip com o código do próprio jogo, rode lá `bash robo/conferir-pacote.sh`.
+
+Os animais vêm da pasta `fauna` do projeto. Mudou um modelo? No servidor, `/bettermodel reload`, e copie
+`plugins/BetterModel/build/assets/bettermodel` por cima de `fauna/pack/assets/bettermodel` (apague a pasta antiga antes: um
+modelo menor deixa arquivos sobrando). O `config.yml` do BetterModel tem de estar com `use-obfuscation: false`, ou os nomes
+mudam a cada vez.
 
 ## Versões do jogo
 

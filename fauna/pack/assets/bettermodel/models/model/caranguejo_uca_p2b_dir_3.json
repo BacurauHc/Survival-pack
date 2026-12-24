@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/caranguejo_uca_caranguejo_uca","particle":"bettermodel:item/caranguejo_uca_caranguejo_uca"},"elements":[{"from":[8.4,3.4,7.9],"to":[11.2,6.6,7.9],"faces":{"north":{"uv":[12.5,0.0,12.875,0.375],"tintindex":0,"texture":"#0"},"south":{"uv":[12.875,0.0,13.25,0.375],"tintindex":0,"texture":"#0"}}}]}

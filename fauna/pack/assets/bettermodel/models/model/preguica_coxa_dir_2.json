@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/preguica_preguica","particle":"bettermodel:item/preguica_preguica"},"elements":[{"from":[9.799999,5.5,6.6],"to":[9.799999,9.7,12.6],"faces":{"east":{"uv":[5.3125,0.8125,6.0625,1.3125],"tintindex":0,"texture":"#0"},"west":{"uv":[6.0625,0.8125,6.8125,1.3125],"tintindex":0,"texture":"#0"}}}]}

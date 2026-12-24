@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/boto_boto","particle":"bettermodel:item/boto_boto"},"elements":[{"from":[11.427211,10.944511,9.106972],"to":[11.7500105,11.267411,10.899372],"faces":{"east":{"uv":[13.75,1.75,14.0,1.8125],"tintindex":0,"texture":"#0"}}}],"display":{"fixed":{"rotation":[7.125034,-3.1852123E-5,45.49996]}}}
