@@ -41,7 +41,7 @@ Saiu versão nova do Minecraft? Confira com `robo/conferir-pacote.sh` do reposit
 
 ## Acrescentar um item
 
-1. No Blockbench, abra o projeto (Java Block/Item). Na textura, use o namespace `survival` e a pasta `item` (ou `movel`).
+1. No Blockbench, abra o projeto (Java Block/Item). Na textura, use o namespace `survival` e a pasta `item` (ou `movel`), e marque-a para as partículas (clique direito nela). Sem isso, as migalhas de quem come saem roxas e pretas.
 2. File > Export > Export Block/Item Model, em `models/item/<id>.json`. Salve a textura em `textures/item/<id>.png`.
 3. Crie `items/<id>.json`:
    ```json

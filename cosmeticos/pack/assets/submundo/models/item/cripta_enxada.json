@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/cripta_enxada"
+    "0": "submundo:item/cripta_enxada",
+    "particle": "submundo:item/cripta_enxada"
   },
   "elements": [
     {

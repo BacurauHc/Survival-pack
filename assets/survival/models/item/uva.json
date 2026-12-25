@@ -2,7 +2,8 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "survival:item/uva"
+		"0": "survival:item/uva",
+		"particle": "survival:item/uva"
 	},
 	"elements": [
 		{

@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/soberano_picareta"
+    "0": "submundo:item/soberano_picareta",
+    "particle": "submundo:item/soberano_picareta"
   },
   "elements": [
     {

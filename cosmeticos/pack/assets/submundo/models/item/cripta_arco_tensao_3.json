@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/cripta_arco"
+    "0": "submundo:item/cripta_arco",
+    "particle": "submundo:item/cripta_arco"
   },
   "elements": [
     {

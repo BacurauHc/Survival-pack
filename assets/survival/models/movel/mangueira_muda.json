@@ -2,7 +2,8 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "survival:movel/mangueira"
+		"0": "survival:movel/mangueira",
+		"particle": "survival:movel/mangueira"
 	},
 	"elements": [
 		{

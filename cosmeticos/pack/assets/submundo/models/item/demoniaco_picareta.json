@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/demoniaco_picareta"
+    "0": "submundo:item/demoniaco_picareta",
+    "particle": "submundo:item/demoniaco_picareta"
   },
   "elements": [
     {

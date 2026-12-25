@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/demoniaco_enxada"
+    "0": "submundo:item/demoniaco_enxada",
+    "particle": "submundo:item/demoniaco_enxada"
   },
   "elements": [
     {

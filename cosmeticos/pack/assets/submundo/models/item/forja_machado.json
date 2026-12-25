@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/forja_machado"
+    "0": "submundo:item/forja_machado",
+    "particle": "submundo:item/forja_machado"
   },
   "elements": [
     {

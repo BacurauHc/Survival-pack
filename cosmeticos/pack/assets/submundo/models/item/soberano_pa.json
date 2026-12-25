@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/soberano_pa"
+    "0": "submundo:item/soberano_pa",
+    "particle": "submundo:item/soberano_pa"
   },
   "elements": [
     {

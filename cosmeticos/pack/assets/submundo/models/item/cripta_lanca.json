@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/cripta_lanca"
+    "0": "submundo:item/cripta_lanca",
+    "particle": "submundo:item/cripta_lanca"
   },
   "elements": [
     {

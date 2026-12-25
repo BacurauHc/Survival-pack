@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/cripta_pa"
+    "0": "submundo:item/cripta_pa",
+    "particle": "submundo:item/cripta_pa"
   },
   "elements": [
     {

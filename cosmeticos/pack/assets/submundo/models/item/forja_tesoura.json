@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/forja_tesoura"
+    "0": "submundo:item/forja_tesoura",
+    "particle": "submundo:item/forja_tesoura"
   },
   "elements": [
     {

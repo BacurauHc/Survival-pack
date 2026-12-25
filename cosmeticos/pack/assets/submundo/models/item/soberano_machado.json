@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/soberano_machado"
+    "0": "submundo:item/soberano_machado",
+    "particle": "submundo:item/soberano_machado"
   },
   "elements": [
     {

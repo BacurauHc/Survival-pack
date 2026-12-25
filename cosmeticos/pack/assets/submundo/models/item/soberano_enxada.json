@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/soberano_enxada"
+    "0": "submundo:item/soberano_enxada",
+    "particle": "submundo:item/soberano_enxada"
   },
   "elements": [
     {

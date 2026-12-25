@@ -2,7 +2,8 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "survival:item/mel_silvestre"
+		"0": "survival:item/mel_silvestre",
+		"particle": "survival:item/mel_silvestre"
 	},
 	"elements": [
 		{

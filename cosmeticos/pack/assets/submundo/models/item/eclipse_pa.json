@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/eclipse_pa"
+    "0": "submundo:item/eclipse_pa",
+    "particle": "submundo:item/eclipse_pa"
   },
   "elements": [
     {

@@ -232,6 +232,7 @@
     Project.texture_width = 16; Project.texture_height = 16;
     const tex = new Texture({ name: m.texNome + '.png', namespace: 'survival', folder: m.pasta }).fromDataURL(m.textura).add(false);
     tex.namespace = 'survival'; tex.folder = m.pasta;
+    tex.particle = true;   // sem isto, as migalhas saem roxas e pretas
     const r = rng(m.seed || 11);
     Undo.initEdit({ outliner: true, elements: [], textures: [tex] });
     const made = [];

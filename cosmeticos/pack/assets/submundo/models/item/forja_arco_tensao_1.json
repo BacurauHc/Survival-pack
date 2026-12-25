@@ -6,7 +6,8 @@
     64
   ],
   "textures": {
-    "0": "submundo:item/forja_arco"
+    "0": "submundo:item/forja_arco",
+    "particle": "submundo:item/forja_arco"
   },
   "elements": [
     {

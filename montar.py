@@ -122,6 +122,8 @@ def conferir_modelo(arquivo, pastas):
                 problema(arquivo, f"textura {ref}: o jogo só carrega {', '.join(pastas)} (veja assets/minecraft/atlases)")
     if "parent" in modelo:
         achar(arquivo, modelo["parent"], "models", ".json")
+    elif "particle" not in texturas:
+        problema(arquivo, "sem a textura particle: as migalhas de quem come e as lascas de quem quebra sairiam roxas e pretas")
     for numero, elemento in enumerate(modelo.get("elements", []), 1):
         for ponta in ("from", "to"):
             if not all(-16 <= v <= 32 for v in elemento.get(ponta, [99])):
