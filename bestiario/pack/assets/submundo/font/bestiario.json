@@ -1,0 +1,954 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\ue200": 1,
+        "\ue201": 2,
+        "\ue202": 4,
+        "\ue203": 8,
+        "\ue204": 16,
+        "\ue205": 32,
+        "\ue206": 64,
+        "\ue207": 128,
+        "\ue208": 256,
+        "\ue300": -1,
+        "\ue301": -2,
+        "\ue302": -4,
+        "\ue303": -8,
+        "\ue304": -16,
+        "\ue305": -32,
+        "\ue306": -64,
+        "\ue307": -128,
+        "\ue308": -256
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/atlas.png",
+      "height": 256,
+      "ascent": 30,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/ficha.png",
+      "height": 256,
+      "ascent": 30,
+      "chars": [
+        "\ue001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/ficha_oculta.png",
+      "height": 256,
+      "ascent": 30,
+      "chars": [
+        "\ue002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/mascote.png",
+      "height": 256,
+      "ascent": 30,
+      "chars": [
+        "\ue003"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/mascote_oculta.png",
+      "height": 256,
+      "ascent": 30,
+      "chars": [
+        "\ue004"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_001.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue102"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_001_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue103"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_002.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue104"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_002_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue105"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_003.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue106"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_003_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue107"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_004.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue108"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_004_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue109"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_005.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue10a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_005_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue10b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_006.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue10c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_006_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue10d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_007.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue10e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_007_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue10f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_008.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue110"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_008_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue111"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_009.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue112"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_009_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue113"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_010.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue114"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_010_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue115"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_011.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue116"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_011_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue117"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_012.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue118"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_012_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue119"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_013.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue11a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_013_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue11b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_014.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue11c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_014_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue11d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_015.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue11e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_015_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue11f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_016.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue120"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_016_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue121"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_017.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue122"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_017_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue123"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_018.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue124"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_018_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue125"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_019.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue126"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_019_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue127"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_020.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue128"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_020_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue129"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_021.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue12a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_021_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue12b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_022.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue12c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_022_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue12d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_023.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue12e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_023_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue12f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_024.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue130"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_024_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue131"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_025.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue132"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_025_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue133"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_026.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue134"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_026_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue135"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_027.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue136"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_027_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue137"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_028.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue138"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_028_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue139"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_029.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue13a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_029_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue13b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_030.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue13c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_030_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue13d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_031.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue13e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_031_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue13f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_032.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue140"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_032_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue141"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_033.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue142"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_033_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue143"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_034.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue144"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_034_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue145"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_035.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue146"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_035_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue147"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_036.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue148"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_036_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue149"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_037.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue14a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_037_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue14b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_038.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue14c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_038_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue14d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_039.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue14e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_039_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue14f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_040.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue150"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_040_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue151"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_041.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue152"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_041_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue153"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_042.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue154"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_042_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue155"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_043.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue156"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_043_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue157"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_044.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue158"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_044_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue159"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_045.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue15a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_045_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue15b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_046.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue15c"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_046_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue15d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_047.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue15e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_047_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue15f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_048.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue160"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_048_oculta.png",
+      "height": 72,
+      "ascent": -7,
+      "chars": [
+        "\ue161"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_049.png",
+      "height": 72,
+      "ascent": 1,
+      "chars": [
+        "\ue162"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "submundo:font/bestiario/retrato_049_oculta.png",
+      "height": 72,
+      "ascent": 1,
+      "chars": [
+        "\ue163"
+      ]
+    }
+  ]
+}

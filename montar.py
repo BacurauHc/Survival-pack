@@ -4,8 +4,9 @@ Um arquivo faltando ou com nome errado não dá erro no jogo: só aparece o cubo
 vem antes, e com qualquer problema o zip não sai. O mesmo conteúdo gera sempre o mesmo zip, byte a byte, para os
 jogadores não baixarem de novo à toa.
 
-O pacote sai de três pastas: assets/, dos plugins de fazenda; cosmeticos/pack/assets/, do Cosméticos; e fauna/pack/assets/,
-dos animais (gerada pelo BetterModel). Cada uma só pode ter os namespaces dela, e nunca pode haver o mesmo arquivo em duas.
+O pacote sai de quatro pastas: assets/, dos plugins de fazenda; cosmeticos/pack/assets/, do Cosméticos; fauna/pack/assets/,
+dos animais (gerada pelo BetterModel); e bestiario/pack/assets/, do Atlas da Fauna. Cada uma só pode ter os caminhos dela,
+e nunca pode haver o mesmo arquivo em duas.
 """
 import json
 import re
@@ -16,8 +17,14 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent
 # De minecraft: só entram os atlas, que o jogo soma aos dele. Qualquer outro arquivo tomaria o lugar de um do jogo.
-ORIGENS = {RAIZ / "assets": ("survival/", "minecraft/atlases/"), RAIZ / "cosmeticos" / "pack" / "assets": ("submundo/",),
-           RAIZ / "fauna" / "pack" / "assets": ("bettermodel/",)}
+# O Cosméticos e o Bestiário dividem o namespace submundo: o segundo só pode mexer no que tem bestiario no nome.
+ORIGENS = {
+    RAIZ / "assets": ("survival/", "minecraft/atlases/"),
+    RAIZ / "cosmeticos" / "pack" / "assets": ("submundo/",),
+    RAIZ / "fauna" / "pack" / "assets": ("bettermodel/",),
+    RAIZ / "bestiario" / "pack" / "assets": ("submundo/font/bestiario", "submundo/items/bestiario/", "submundo/models/item/bestiario/",
+                                             "submundo/textures/item/bestiario/", "submundo/textures/font/bestiario/"),
+}
 ZIP = RAIZ / "survival-pack.zip"
 NOME = re.compile(r"[a-z0-9_./-]+")
 problemas = []
@@ -127,14 +134,32 @@ def conferir_modelo(arquivo, pastas):
                 problema(arquivo, f"elemento {numero}, face {lado}: uv fora de 0 a 16: {face['uv']}")
 
 
-def conferir_textura(arquivo):
+def conferir_textura(arquivo, da_fonte=False):
     dados = arquivo.read_bytes()
     if dados[:8] != b"\x89PNG\r\n\x1a\n":
         problema(arquivo, "não é um PNG de verdade")
         return
     largura, altura = struct.unpack(">II", dados[16:24])
+    if da_fonte:  # figura de fonte pode ter qualquer proporção, mas o jogo só aceita letra de até 256 pixels
+        if max(largura, altura) > 256:
+            problema(arquivo, f"figura de {largura}x{altura}: o jogo só aceita até 256x256 numa fonte")
+        return
     if largura != altura and not arquivo.with_name(arquivo.name + ".mcmeta").is_file():
         problema(arquivo, f"textura de {largura}x{altura}: devia ser quadrada (ou animada, com .mcmeta)")
+
+
+def conferir_fonte(arquivo):
+    """Uma figura que falta numa fonte derruba a fonte inteira: o menu do atlas ficaria só com quadradinhos."""
+    vistas = {}
+    for fonte in ler(arquivo).get("providers", []):
+        if fonte.get("type") != "bitmap":
+            continue
+        achar(arquivo, fonte.get("file", "").removesuffix(".png"), "textures", ".png")
+        if fonte.get("ascent", 0) > fonte.get("height", 8):
+            problema(arquivo, f"{fonte.get('file')}: ascent maior que height, e o jogo recusa a fonte")
+        for letra in "".join(fonte.get("chars", [])).replace("\0", ""):
+            if vistas.setdefault(letra, fonte.get("file")) != fonte.get("file") and "\ue000" <= letra <= "\uf8ff":
+                problema(arquivo, f"a letra {ord(letra):04X} aparece em {vistas[letra]} e em {fonte.get('file')}")
 
 
 def main():
@@ -152,8 +177,10 @@ def main():
             conferir_item(arquivo)
         elif pasta == "models" and arquivo.suffix == ".json":
             conferir_modelo(arquivo, pastas)
+        elif pasta == "font" and arquivo.suffix == ".json":
+            conferir_fonte(arquivo)
         elif pasta == "textures" and arquivo.suffix == ".png":
-            conferir_textura(arquivo)
+            conferir_textura(arquivo, caminho.split("/")[2] == "font")
         elif arquivo.suffix not in (".json", ".mcmeta", ".ogg"):
             problema(arquivo, "este tipo de arquivo não vai no pacote (o .bbmodel fica na pasta blockbench)")
 
