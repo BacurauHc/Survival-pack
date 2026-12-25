@@ -1,6 +1,6 @@
 window.AG = (function () {
   const fs = require('fs');
-  const ROOT = 'D:/Servidor/Claude/survival-pack/';
+  const ROOT = process.env.USERPROFILE.replace(/\\/g, '/') + '/Documents/Servidor/Claude/survival-pack/';
   function hash(s) { let h = 2166136261; for (const c of s) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
   function rng(seed) { let s = seed || 1; return () => { s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; }
   function rgb(c) { return Array.isArray(c) ? c : [parseInt(c.slice(1, 3), 16), parseInt(c.slice(3, 5), 16), parseInt(c.slice(5, 7), 16)]; }
