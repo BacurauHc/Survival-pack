@@ -1,0 +1,1 @@
+{"textures":{"1":"bettermodel:item/fornalha_fornalha_luz_e","particle":"bettermodel:item/fornalha_fornalha_luz_e"},"elements":[{"light_emission":15,"from":[-4.3999996,-1.3999996,4.6000004],"to":[20.4,18.599998,5.6000004],"faces":{"north":{"uv":[0.0,0.0,12.5,10.0],"tintindex":0,"texture":"#1"}}}]}

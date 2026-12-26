@@ -4,8 +4,8 @@ Um arquivo faltando ou com nome errado não dá erro no jogo: só aparece o cubo
 vem antes, e com qualquer problema o zip não sai. O mesmo conteúdo gera sempre o mesmo zip, byte a byte, para os
 jogadores não baixarem de novo à toa.
 
-O pacote sai de quatro pastas: assets/, dos plugins de fazenda; cosmeticos/pack/assets/, do Cosméticos; fauna/pack/assets/,
-dos animais (gerada pelo BetterModel); e bestiario/pack/assets/, do Atlas da Fauna. Cada uma só pode ter os caminhos dela,
+O pacote sai de cinco pastas: assets/, dos plugins de fazenda; cosmeticos/pack/assets/, do Cosméticos; fauna/pack/assets/,
+dos animais (gerada pelo BetterModel); bestiario/pack/assets/, do Atlas da Fauna; e boss/pack/assets/, dos bosses. Cada uma só pode ter os caminhos dela,
 e nunca pode haver o mesmo arquivo em duas.
 """
 import json
@@ -24,6 +24,8 @@ ORIGENS = {
     RAIZ / "fauna" / "pack" / "assets": ("bettermodel/",),
     RAIZ / "bestiario" / "pack" / "assets": ("submundo/font/bestiario", "submundo/items/bestiario/", "submundo/models/item/bestiario/",
                                              "submundo/textures/item/bestiario/", "submundo/textures/font/bestiario/"),
+    RAIZ / "boss" / "pack" / "assets": ("bettermodel/items/model/", "bettermodel/models/model/", "bettermodel/textures/item/",
+                                        "survival/items/cristal_", "survival/models/item/cristal_", "survival/textures/item/cristal_"),
 }
 ZIP = RAIZ / "survival-pack.zip"
 NOME = re.compile(r"[a-z0-9_./-]+")

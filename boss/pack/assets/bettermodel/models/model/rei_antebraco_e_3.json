@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/rei_rei","particle":"bettermodel:item/rei_rei"},"elements":[{"from":[1.2000003,-8.0,7.6800003],"to":[8.4,6.4,7.6800003],"faces":{"north":{"uv":[13.78125,0.71875,13.5,1.28125],"tintindex":0,"texture":"#0"},"south":{"uv":[11.15625,0.75,10.875,1.3125],"tintindex":0,"texture":"#0"}}}],"display":{"fixed":{"rotation":[0.0,-90.0,0.0]}}}

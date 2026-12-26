@@ -1,0 +1,1 @@
+{"textures":{"1":"bettermodel:item/rei_rei_luz_e","particle":"bettermodel:item/rei_rei_luz_e"},"elements":[{"light_emission":15,"from":[1.9000001,2.3880005,4.5839996],"to":[14.1,15.075996,5.804],"faces":{"north":{"uv":[0.0,0.0,6.0,6.25],"tintindex":0,"texture":"#1"}}}]}

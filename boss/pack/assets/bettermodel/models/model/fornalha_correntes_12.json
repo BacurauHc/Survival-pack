@@ -1,0 +1,1 @@
+{"textures":{"0":"bettermodel:item/fornalha_fornalha","particle":"bettermodel:item/fornalha_fornalha"},"elements":[{"from":[0.0,-6.545455,24.0],"to":[16.0,8.0,24.0],"faces":{"north":{"uv":[12.40625,0.71875,13.09375,1.34375],"tintindex":0,"texture":"#0"},"south":{"uv":[13.09375,0.71875,13.78125,1.34375],"tintindex":0,"texture":"#0"}}}]}
