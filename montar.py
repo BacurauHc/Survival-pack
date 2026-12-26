@@ -25,7 +25,8 @@ ORIGENS = {
     RAIZ / "bestiario" / "pack" / "assets": ("submundo/font/bestiario", "submundo/items/bestiario/", "submundo/models/item/bestiario/",
                                              "submundo/textures/item/bestiario/", "submundo/textures/font/bestiario/"),
     RAIZ / "boss" / "pack" / "assets": ("bettermodel/items/model/", "bettermodel/models/model/", "bettermodel/textures/item/",
-                                        "survival/items/cristal_", "survival/models/item/cristal_", "survival/textures/item/cristal_"),
+                                        "survival/items/cristal_", "survival/models/item/cristal_", "survival/textures/item/cristal_",
+                                        "survival/items/estilhaco_", "survival/models/item/estilhaco_"),
 }
 ZIP = RAIZ / "survival-pack.zip"
 NOME = re.compile(r"[a-z0-9_./-]+")
