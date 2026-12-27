@@ -15,9 +15,10 @@ O resource pack do servidor. O AgroBase manda cada jogador baixar o zip publicad
 | `fauna/pack/assets/bettermodel/` | Os 49 animais. Gerado pelo BetterModel: não edite à mão |
 | `bestiario/pack/assets/submundo/` | O Atlas da Fauna: o livro, os retratos e os botões. Gerado: não edite à mão |
 | `boss/pack/assets/` | O modelo dos bosses, o cristal e o estilhaço de cada um. Gerado pelo projeto `submundoboss`: não edite à mão |
+| `noites/pack/assets/` | As criaturas das noites, os arautos e o Aprendiz do Coveiro. Gerado pelo `arte/pacote.py` do projeto `submundonoites`: não edite à mão |
 | `blockbench/` | Os projetos `.bbmodel`. Não vão no zip |
 
-O zip junta `assets/`, `cosmeticos/pack/assets/`, `fauna/pack/assets/`, `bestiario/pack/assets/` e `boss/pack/assets/`. O `montar.py` recusa
+O zip junta `assets/`, `cosmeticos/pack/assets/`, `fauna/pack/assets/`, `bestiario/pack/assets/`, `boss/pack/assets/` e `noites/pack/assets/`. O `montar.py` recusa
 arquivo repetido entre elas, pasta de outro dono, referência que não existe e textura que o jogo não carregaria. O
 Cosméticos e o Atlas dividem o namespace `submundo`: tudo do Atlas fica em pastas e arquivos com `bestiario` no nome.
 
