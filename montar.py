@@ -6,7 +6,7 @@ jogadores não baixarem de novo à toa.
 
 O pacote sai de seis pastas: assets/, dos plugins de fazenda; cosmeticos/pack/assets/, do Cosméticos; fauna/pack/assets/,
 dos animais (gerada pelo BetterModel); bestiario/pack/assets/, do Atlas da Fauna; boss/pack/assets/, dos bosses; e noites/pack/assets/, das
-criaturas das noites, dos arautos e do Aprendiz do Coveiro. Cada uma só pode ter os caminhos dela,
+criaturas das noites, dos arautos, do Aprendiz do Coveiro e da Lilith. Cada uma só pode ter os caminhos dela,
 e nunca pode haver o mesmo arquivo em duas.
 """
 import json
@@ -29,7 +29,7 @@ ORIGENS = {
                                         "survival/items/cristal_", "survival/models/item/cristal_", "survival/textures/item/cristal_",
                                         "survival/items/estilhaco_", "survival/models/item/estilhaco_"),
     RAIZ / "noites" / "pack" / "assets": tuple(f"bettermodel/{pasta}/{nome}_" for pasta in ("items/model", "models/model", "textures/item")
-                                               for nome in ("noite", "arauto", "aprendiz")),
+                                               for nome in ("noite", "arauto", "aprendiz", "lilith")),
 }
 ZIP = RAIZ / "survival-pack.zip"
 NOME = re.compile(r"[a-z0-9_./-]+")
