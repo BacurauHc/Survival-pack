@@ -57,7 +57,7 @@ Móvel: desenhe do chão para cima, com a **frente no norte**, e ponha o modelo 
 ## Publicar
 
 1. Commit e push na `main`. A Action confere, monta o zip e cria uma Release.
-2. No servidor, `/agrobase pacote recarregar`.
+2. No survival, `/agrobase pacote recarregar`; no lobby, `/limiar recarregar`. Sem o segundo, o lobby manda o pacote velho e cada pessoa carrega dois.
 
 Até o passo 2, o servidor continua mandando a versão anterior, e ninguém é desconectado.
 
